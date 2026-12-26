@@ -1,6 +1,10 @@
 # smart-orchestrator
 
-A Claude Code plugin. The main session plans, decides and checks; subagents sized to each task do the rest. The goal is to use fewer tokens without losing quality.
+A Claude Code plugin. The main session plans, decides and checks; subagents sized to each task do the rest.
+
+- **It aims to keep costs low.** Each task goes to the smallest model and reasoning effort that can do it well, so the expensive model is kept for the hard parts.
+- **Important items stay visible and organised.** Your open actions, risks and decisions stand in one file per session, grouped by topic, next to what is running.
+- **Noise is cut.** Status reports, recaps and finished items stay out of that file, and chat gets a line or two with a link to it.
 
 ## The three skills
 

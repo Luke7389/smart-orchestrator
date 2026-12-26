@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "smart-orchestrator",
-      "description": "Plan and check in the main session, delegate the rest to sized subagents.",
+      "description": "Aims to keep costs low by delegating to subagents sized to each task, keeps important items visible and organised, and cuts the noise.",
       "source": "./"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "name": "smart-orchestrator",
   "version": "0.2.0",
-  "description": "The main session plans and checks; subagents sized by model and reasoning effort do the rest. Includes skills for cloud placement and for tracking outstanding work.",
+  "description": "Aims to keep costs low: the main session plans and checks, and subagents sized by model and reasoning effort do the rest. Important actions, risks and decisions stay visible and organised in one file, and noise is cut.",
   "license": "MIT"
 }
