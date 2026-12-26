@@ -1,0 +1,6 @@
+{
+  "name": "smart-orchestrator",
+  "version": "0.1.0",
+  "description": "The main session plans and checks; subagents sized by model and reasoning effort do the rest. Includes skills for cloud placement and for tracking outstanding work.",
+  "license": "MIT"
+}

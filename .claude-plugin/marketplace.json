@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "smart-orchestrator",
+  "description": "Marketplace holding the smart-orchestrator plugin.",
+  "owner": {
+    "name": "smart-orchestrator contributors"
+  },
+  "plugins": [
+    {
+      "name": "smart-orchestrator",
+      "description": "Plan and check in the main session, delegate the rest to sized subagents.",
+      "source": "./"
+    }
+  ]
+}
