@@ -14,10 +14,10 @@ The plugin ships four agents: `worker-haiku` (read-only lookup), `worker-haiku-h
 
 ## Install as a plugin
 
-In Claude Code, from a local copy of this folder:
+In Claude Code:
 
 ```
-/plugin marketplace add /path/to/smart-orchestrator
+/plugin marketplace add Luke7389/smart-orchestrator
 /plugin install smart-orchestrator@smart-orchestrator
 ```
 
