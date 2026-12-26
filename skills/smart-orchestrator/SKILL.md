@@ -61,7 +61,7 @@ After one miss, first repair the brief or raise the effort. Move to a stronger m
 ## Where effort is set
 
 - **Agent tool**: takes a model on each call. Effort comes from the `effort` field in the agent definition's frontmatter. Claude Code 2.1.292 or later also accepts `effort` on the call; use it only if the tool in your session shows that parameter.
-- **Workflow tool**: `agent()` takes `model` and `effort` on each call. A workflow needs the user's opt-in, and loading this skill is not that opt-in.
+- **Workflow tool**: `agent()` takes `model` and `effort` on each call. A workflow needs the user's opt-in. Loading this skill is not that opt-in, unless the user's or the project's own instructions say it is.
 
 Example, only after the user has opted in:
 
