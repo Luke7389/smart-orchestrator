@@ -6,7 +6,7 @@ A Claude Code plugin. The main session plans, decides and checks; subagents size
 
 - `smart-orchestrator`: decides what to delegate, which model and reasoning effort each worker gets, how to brief it and how to check its result.
 - `smart-cloud-orchestrator`: decides where a worker runs.
-- `outstanding`: keeps one file that tracks running workers, open actions and decisions.
+- `outstanding`: keeps one file that tracks running workers, open actions and decisions. Its last section holds Claude's own notes for the session.
 
 `smart-orchestrator` sizes a worker. When `smart-cloud-orchestrator` is present, it places the worker. When `outstanding` is present, the main session records the worker in its file. `smart-orchestrator` also works without the other two.
 
@@ -26,6 +26,27 @@ Skill and agent names then carry the `smart-orchestrator:` prefix.
 ## Install by copying folders
 
 Copy any folder under `skills/` to `~/.claude/skills/` (all projects) or `.claude/skills/` (one project). `smart-orchestrator` also uses the agents: copy `agents/*.md` to `~/.claude/agents/` or `.claude/agents/`. Restart Claude Code.
+
+## The hook
+
+The plugin runs one script on your machine: `skills/outstanding/print-after-compact.sh`. After each context compaction it prints the session's outstanding file, so Claude has its notes back. It reads that one file, writes nothing and uses no network. It needs `sh`.
+
+If you installed by copying folders, add the hook to `~/.claude/settings.json` yourself:
+
+```json
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          { "type": "command", "command": "sh ~/.claude/skills/outstanding/print-after-compact.sh", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
+```
 
 ## Requirements
 

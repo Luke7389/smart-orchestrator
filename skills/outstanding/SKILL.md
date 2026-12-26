@@ -64,7 +64,7 @@ Actions:
 
 - Always the last section of the file, so the user's part stays on top. The rule against informational content does not apply here, but every line must be something Claude needs later: branch heads and commits, what is still to be joined or handed over, agreements with other sessions, files or programs Claude must clean up, a decision of the user's that covers only the current work (with their words and the date).
 - Memory or notes: a fact goes into memory only if a different session, on different work, needs it. A state, a plan, a hold, a hand-over or a preference about the current piece of work goes into the notes. When unsure, notes.
-- Read the notes at the start of a session that continues earlier work and after every context compaction, before the next action.
+- Read the notes at the start of a session that continues earlier work and after every context compaction, before the next action. The plugin's `SessionStart` hook (`print-after-compact.sh`) prints the file after a compaction. If it did not (the hook is not installed, or a scheduled task uses its task name in the file name), read the file yourself.
 - Change a note when the fact changes and delete it when it is used up; no history. Notes hold nothing that the user must do or decide: that stands in their part.
 - Notes alone do not keep the file alive for long: when the work is finished, move what is still valid for other sessions into memory, then delete the file.
 
