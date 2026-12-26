@@ -20,7 +20,7 @@ File: `<project root>/.claude/OUTSTANDING-<session>.md`. `<session>` is the firs
 
 ## Shape
 
-```markdown
+````markdown
 # Outstanding (session <session>)
 
 Updated <YYYY-MM-DD HH:MM>. Claude keeps this current and deletes it when empty.
@@ -50,7 +50,7 @@ Actions:
 ## Claude's notes (you can skip this)
 
 - <One fact Claude needs later in this session.>
-```
+````
 
 ## What goes in
 
